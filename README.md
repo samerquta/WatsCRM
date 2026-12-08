@@ -1,3 +1,7 @@
+<p align="center">
+  <strong>English</strong> · <a href="./README.ar.md">العربية</a>
+</p>
+
 # WatsCRM — CRM Template for WhatsApp
 
 > Self-hosted CRM template for WhatsApp® — shared inbox, contacts, sales
